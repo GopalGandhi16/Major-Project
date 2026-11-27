@@ -1,0 +1,99 @@
+{
+  "metrics": {
+    "total_queries": 8,
+    "top1_accuracy": 100.0,
+    "top3_accuracy": 100.0,
+    "avg_latency_ms": 356.6,
+    "avg_similarity_score": 0.7035
+  },
+  "queries": [
+    {
+      "id": "Q1",
+      "category": "Company Eligibility & CGPA",
+      "query": "What are the eligibility and academic criteria for Nutanix?",
+      "top1_company": "Nutanix",
+      "top1_role": "Systems Reliability Engineer (SRE) Role \u2013 Intern",
+      "top1_section": "eligibility_criteria",
+      "top1_score": 0.6471,
+      "latency_ms": 2658.3,
+      "status": "PASS (Top-1)"
+    },
+    {
+      "id": "Q2",
+      "category": "Role Skills & Competencies",
+      "query": "What skills and competencies are required for Associate Software Engineer at Accenture?",
+      "top1_company": "Accenture",
+      "top1_role": "Associate Software Engineer",
+      "top1_section": "compensation_and_location",
+      "top1_score": 0.7687,
+      "latency_ms": 33.1,
+      "status": "PASS (Top-1)"
+    },
+    {
+      "id": "Q3",
+      "category": "Selection & Interview Process",
+      "query": "What are the interview rounds and selection stages for ZS Associates?",
+      "top1_company": "ZS Associates",
+      "top1_role": "Platform Services Associate Analyst",
+      "top1_section": "selection_process",
+      "top1_score": 0.7624,
+      "latency_ms": 26.0,
+      "status": "PASS (Top-1)"
+    },
+    {
+      "id": "Q4",
+      "category": "Multi-Role Company Discovery",
+      "query": "What roles and packages are offered by Quantiphi?",
+      "top1_company": "Quantiphi",
+      "top1_role": "Software Developer",
+      "top1_section": "role_description",
+      "top1_score": 0.668,
+      "latency_ms": 29.5,
+      "status": "PASS (Top-1)"
+    },
+    {
+      "id": "Q5",
+      "category": "Internship Stipend Query",
+      "query": "Which companies offer internships with 45k or 50k stipend?",
+      "top1_company": "Philips",
+      "top1_role": "Graduate Engineer interns.",
+      "top1_section": "compensation_and_location",
+      "top1_score": 0.634,
+      "latency_ms": 23.4,
+      "status": "PASS (Top-1)"
+    },
+    {
+      "id": "Q6",
+      "category": "Non-Tech / Startup Multi-Role",
+      "query": "What roles are available at TravClan for freshers?",
+      "top1_company": "TravClan",
+      "top1_role": "Business Development Associate",
+      "top1_section": "eligibility_criteria",
+      "top1_score": 0.7645,
+      "latency_ms": 28.3,
+      "status": "PASS (Top-1)"
+    },
+    {
+      "id": "Q7",
+      "category": "Compensation & Location",
+      "query": "What is the CTC package and job location for Schneider Electric?",
+      "top1_company": "Schneider Electric",
+      "top1_role": "Graduate Engineer Trainee",
+      "top1_section": "compensation_and_location",
+      "top1_score": 0.6957,
+      "latency_ms": 26.0,
+      "status": "PASS (Top-1)"
+    },
+    {
+      "id": "Q8",
+      "category": "High CTC Specialist Role",
+      "query": "What are the requirements and package for Specialist Programmer at Infosys?",
+      "top1_company": "Infosys",
+      "top1_role": "Specialist Programmer",
+      "top1_section": "compensation_and_location",
+      "top1_score": 0.6873,
+      "latency_ms": 28.3,
+      "status": "PASS (Top-1)"
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "total_pdf_pages_processed": 323,
+  "total_unique_companies_identified": 103,
+  "total_individual_job_roles_identified": 128,
+  "successfully_extracted_records": 0,
+  "duplicate_records_detected": 123,
+  "records_requiring_manual_review": 5,
+  "pages_with_extraction_failures": [
+    1,
+    2,
+    161
+  ],
+  "special_pages_details": [
+    {
+      "page": 1,
+      "description": "Cover/Title page with 'Nutanix' title only"
+    },
+    {
+      "page": 2,
+      "description": "TOC/Fragment page"
+    },
+    {
+      "page": 161,
+      "description": "Copy of Tab 1 delimiter page"
+    }
+  ],
+  "companies_with_multiple_roles": {
+    "count": 18,
+    "companies": {
+      "Infosys": [
+        "Specialist Programmer",
+        "System Engineer"
+      ],
+      "Vconstruct": [
+        "Project Engineer – Virtual Builder",
+        "Software Engineer – Software Solutions for Construction",
+        "Data Science Engineer - DSA"
+      ],
+      "ZS Associates": [
+        "Platform Services Associate Analyst",
+        "Software Engineer – Test"
+      ],
+      "Tech Mahindra": [
+        "Associate Software Engineer / Supercoder",
+        "Associate Software Engineer"
+      ],
+      "Principal Global Services": [
+        "Trainee Developer",
+        "Trainee Analyst"
+      ],
+      "Philips": [
+        "Graduate Engineer interns.",
+        "Graduate Engineer"
+      ],
+      "Sagacious IP": [
+        "Patent Analyst",
+        "Patent Analyst Intern"
+      ],
+      "Porter": [
+        "SDE1 Intern",
+        "Analytics Intern"
+      ],
+      "Turing": [
+        "Data Analyst",
+        "Business Analyst"
+      ],
+      "Nexcellerate Technologies": [
+        "Application SDE",
+        "AI Software Development Engineer (SDE)"
+      ],
+      "Kickdrum": [
+        "Software Developer",
+        "Software Intern (KDU-er)"
+      ],
+      "Quantiphi": [
+        "Data Engineer",
+        "Business Analyst",
+        "Software Developer",
+        "Platform Engineer",
+        "Stipend"
+      ],
+      "Solar Industries India Limited": [
+        "IIoT Intern (Control Room)",
+        "IIoT Intern (Field)",
+        "Data Analyst Intern"
+      ],
+      "Grindwell Norton Limited": [
+        "Summer Intern",
+        "Graduate Engineer Trainee"
+      ],
+      "TravClan": [
+        "Business Development Associate",
+        "Relationship Manager",
+        "Operations Associate (Rotational Day and Night Shift)",
+        "Finance Associate"
+      ],
+      "Tata Technologies": [
+        "Graduate Engineer Trainee – CS/IT",
+        "Graduate Engineer Trainee – Mechanical"
+      ],
+      "Krutanic Solutions": [
+        "Business Development Executive",
+        "Data Analytics Roles"
+      ],
+      "Zepto": [
+        "Intern – Motherhub Operations",
+        "Assistant Under Training (AUT)"
+      ]
+    }
+  },
+  "duplicate_records_summary": [
+    {
+      "company_id": "nutanix",
+      "company_name": "Nutanix",
+      "role_name": "Systems Reliability Engineer (SRE) Role – Intern",
+      "part1_page_start": 3,
+      "part1_page_end": 4,
+      "part2_page_start": 162,
+      "part2_page_end": 163
+    },
+    {
+      "company_id": "cognizant",
+      "company_name": "Cognizant",
+      "role_name": "Engineer Trainee",
+      "part1_page_start": 5,
+      "part1_page_end": 7,
+      "part2_page_start": 164,
+      "part2_page_end": 166
+    },
+    {
+      "company_id": "accenture",
+      "company_name": "Accenture",
+      "role_name": "Associate Software Engineer",
+      "part1_page_start": 7,
+      "part1_page_end": 8,
+      "part2_page_start": 166,
+      "part2_page_end": 167
+    },
+    {
+      "company_id": "capgemini",
+      "company_name": "Capgemini",
+      "role_name": "Analyst",
+      "part1_page_start": 9,
+      "part1_page_end": 10,
+      "part2_page_start": 168,
+      "part2_page_end": 169
+    },
+    {
+      "company_id": "larsen_toubro_infotech",
+      "company_name": "Larsen & Toubro Infotech",
+      "role_name": "Graduate Engineer Trainee (GET)",
+      "part1_page_start": 11,
+      "part1_page_end": 13,
+      "part2_page_start": 170,
+      "part2_page_end": 172
+    },
+    {
+      "company_id": "infosys",
+      "company_name": "Infosys",
+      "role_name": "Specialist Programmer",
+      "part1_page_start": 13,
+      "part1_page_end": 14,
+      "part2_page_start": 172,
+      "part2_page_end": 173
+    },
+    {
+      "company_id": "infosys",
+      "company_name": "Infosys",
+      "role_name": "System Engineer",
+      "part1_page_start": 13,
+      "part1_page_end": 14,
+      "part2_page_start": 172,
+      "part2_page_end": 173
+    },
+    {
+      "company_id": "amadeus",
+      "company_name": "Amadeus",
+      "role_name": "Software Engineer",
+      "part1_page_start": 15,
+      "part1_page_end": 18,
+      "part2_page_start": 174,
+      "part2_page_end": 177
+    },
+    {
+      "company_id": "globallogic",
+      "company_name": "GlobalLogic",
+      "role_name": "Associate Software Engineer",
+      "part1_page_start": 19,
+      "part1_page_end": 20,
+      "part2_page_start": 178,
+      "part2_page_end": 179
+    },
+    {
+      "company_id": "bristlecone",
+      "company_name": "Bristlecone",
+      "role_name": "Associate Engineer",
+      "part1_page_start": 21,
+      "part1_page_end": 23,
+      "part2_page_start": 180,
+      "part2_page_end": 182
+    },
+    {
+      "company_id": "vconstruct",
+      "company_name": "Vconstruct",
+      "role_name": "Project Engineer – Virtual Builder",
+      "part1_page_start": 23,
+      "part1_page_end": 25,
+      "part2_page_start": 182,
+      "part2_page_end": 184
+    },
+    {
+      "company_id": "vconstruct",
+      "company_name": "Vconstruct",
+      "role_name": "Software Engineer – Software Solutions for Construction",
+      "part1_page_start": 23,
+      "part1_page_end": 25,
+      "part2_page_start": 182,
+      "part2_page_end": 184
+    },
+    {
+      "company_id": "vconstruct",
+      "company_name": "Vconstruct",
+      "role_name": "Data Science Engineer - DSA",
+      "part1_page_start": 23,
+      "part1_page_end": 25,
+      "part2_page_start": 182,
+      "part2_page_end": 184
+    },
+    {
+      "company_id": "zs_associates",
+      "company_name": "ZS Associates",
+      "role_name": "Platform Services Associate Analyst",
+      "part1_page_start": 25,
+      "part1_page_end": 27,
+      "part2_page_start": 184,
+      "part2_page_end": 186
+    },
+    {
+      "company_id": "zs_associates",
+      "company_name": "ZS Associates",
+      "role_name": "Software Engineer – Test",
+      "part1_page_start": 25,
+      "part1_page_end": 27,
+      "part2_page_start": 184,
+      "part2_page_end": 186
+    },
+    {
+      "company_id": "aspect_ratio",
+      "company_name": "Aspect Ratio",
+      "role_name": "Analyst",
+      "part1_page_start": 28,
+      "part1_page_end": 29,
+      "part2_page_start": 187,
+      "part2_page_end": 188
+    },
+    {
+      "company_id": "varroc",
+      "company_name": "Varroc",
+      "role_name": "Graduate Engineer Trainee",
+      "part1_page_start": 29,
+      "part1_page_end": 30,
+      "part2_page_start": 188,
+      "part2_page_end": 189
+    },
+    {
+      "company_id": "tech_mahindra",
+      "company_name": "Tech Mahindra",
+      "role_name": "Associate Software Engineer / Supercoder",
+      "part1_page_start": 30,
+      "part1_page_end": 31,
+      "part2_page_start": 189,
+      "part2_page_end": 190
+    },
+    {
+      "company_id": "schneider_electric",
+      "company_name": "Schneider Electric",
+      "role_name": "Graduate Engineer Trainee",
+      "part1_page_start": 31,
+      "part1_page_end": 32,
+      "part2_page_start": 190,
+      "part2_page_end": 191
+    },
+    {
+      "company_id": "cognida_ai",
+      "company_name": "Cognida.ai",
+      "role_name": "Associate AI Engineer",
+      "part1_page_start": 33,
+      "part1_page_end": 33,
+      "part2_page_start": 192,
+      "part2_page_end": 192
+    }
+  ]
+}

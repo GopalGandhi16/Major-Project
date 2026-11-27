@@ -1,0 +1,21 @@
+{
+  "status": "SUCCESS",
+  "collection_name": "placement_intelligence",
+  "chroma_dir": "e:\\Major-Project\\data\\chroma_db",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "distance_metric": "cosine",
+  "total_documents": 128,
+  "total_chunks_indexed": 552,
+  "section_breakdown": {
+    "company_overview": 61,
+    "role_description": 42,
+    "required_skills": 64,
+    "eligibility_criteria": 97,
+    "compensation_and_location": 94,
+    "selection_process": 66,
+    "full_role": 128
+  },
+  "build_timestamp": "2026-11-04T09:57:43Z",
+  "build_duration_seconds": 24.95
+}
